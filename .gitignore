@@ -1,0 +1,48 @@
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded datasets
+/task2/data/
+/task3/data/
+
+# Dependencies
+node_modules/
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Downloaded datasets
+/Custom CNN to Detect Road Sign Occlusion/data/
+/Attention Visualizer for Machine Translation/data/
+
+# Unnecessary files
+node_modules/
+*.log
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
